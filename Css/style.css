@@ -1,0 +1,632 @@
+:root {
+  --primary: #6c3bff;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e8edf6;
+  --text: #0f172a;
+  --muted: #64748b;
+
+  --blue: #2563eb;
+  --orange: #f59e0b;
+  --red: #ef4444;
+  --green: #22c55e;
+
+  --fav-bg: #fff7ed;
+  --emg-bg: #fef2f2;
+
+  --shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+}
+
+* {
+  font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial,
+    sans-serif;
+}
+
+body {
+  color: var(--text);
+  background: radial-gradient(
+      900px 420px at 75% 15%,
+      rgba(108, 59, 255, 0.1),
+      transparent 60%
+    ),
+    radial-gradient(
+      750px 420px at 15% 85%,
+      rgba(37, 99, 235, 0.08),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #f8fafc 0%, #f5f7ff 100%);
+  min-height: 100vh;
+}
+
+ .topnav {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(3px);
+  border-bottom: 1px solid rgba(232, 237, 246, 0.9);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+.badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 14px;
+  background-image:linear-gradient(#742AFC,#6731FA) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 24px rgba(108, 59, 255, 0.25);
+
+}
+.hub{
+    color:var(--primary)
+}
+.contact-p{
+    font-size: 11px;
+    font-weight: 500;
+}
+.btn-add {
+   background-image:linear-gradient(to left,#5B36F8,#742AFC) ;
+  border: 1px solid var(--primary);
+  border-radius: 14px;
+  padding: 8px 13px;
+  box-shadow: 0 12px 28px  rgba(108, 59, 255, 0.22);
+  color: #fff;
+  font-weight: 600;
+  font-size: 13px;
+  transition:all 0.1s;
+  
+  
+}
+.btn-add:hover {
+    transform: translateY(-2px);
+  box-shadow: 0 12px 28px #DCC5FE;
+  border-color: #5c2ff0;
+  color: #fff;
+}
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  color: oklch(55.1% .027 264.364);
+}
+
+
+
+
+.icon-btn:hover {
+  border-radius: 12px;
+  background: #F3F4F6;
+  color:#364153
+ 
+}
+.user-img{
+    width:17%;
+    border-radius: 10px;
+    
+}
+.user-img img{
+    width:100%;
+     border-radius: 10px;
+}
+
+
+
+
+/* bodyy */
+.badge-body1 {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background-image:linear-gradient(#2678FF,#1963FD) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 24px rgb(199, 221, 255,0.8);
+
+}
+.badge-body2 {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background-image:linear-gradient(-200deg,#FFAB00,#FF7500) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 23px rgb(255, 231, 194,0.8);
+
+}
+.badge-body3 {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background-image:linear-gradient(-200deg,#F91447,#F10033) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 23px #FFC6D4;
+
+}
+.card-items .inner{
+    border: solid 2px #EBEDEF;
+   
+    
+}
+.card-items .inner:hover{
+    box-shadow: 2px 2px 20px #E0E2E4;
+}
+.main-section{
+    margin-block: 110px;
+}
+.total-users{
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.contacts{
+font-size: 0.8rem;
+color:#777F8A
+
+}
+.inner-search {
+  position: relative;
+   border-radius: 12px;
+ 
+}
+.inner-search  i {
+  position: absolute;
+  left: 10px;
+  top: 32%;
+  color: #9ca3af;
+  font-size: 16px;
+ 
+}
+.search-input {
+  width: 100%;
+  padding: 8px 10px 8px 44px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  font-size: 16px;
+  outline: none;
+}
+.search-input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.nocont-icon{
+    width: 70px;
+  height: 70px;
+  border-radius: 14px;
+  color:#D1D5DC;
+  background-color:#F3F4F6;
+
+}
+.clickAdd1{
+    color:#6A7282;
+    font-weight: 600;
+}
+.clickAdd{
+    font-size: 0.9rem;
+    color:#99A1C0
+}
+
+.badge-body4 {
+  width: 35px;
+  height: 35px;
+  border-radius: 12px;
+  background-image:linear-gradient(-200deg,#FFAB00,#FF7500) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 23px rgb(255, 231, 194,0.8);
+
+}
+.fav{
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.quick{
+    font-size: 0.6rem;
+}
+.fav-color{
+    background-color:#FFFBEB ;
+    border-radius: 8px 8px 0 0;
+}
+.fav-color1{
+    background-color: #FEF1F2;
+    border-radius: 8px 8px 0 0;
+}
+.fav-height{
+    height: auto;
+     border:solid 1px #E1E2E4;
+     box-shadow: 2px 2px 2px #E1E2E4;
+    
+
+}
+.badge-body5 {
+  width: 35px;
+  height: 35px;
+  border-radius: 14px;
+  background-image:linear-gradient(-200deg,#F91447,#F10033) ;
+  color: #fff;
+ 
+  box-shadow: 0 10px 23px #FFC6D4;
+
+}
+.layer{
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+ background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);    
+ 
+
+}
+.modal-card{
+    background-color: white;
+    height:550px;
+    width:400px;
+    scrollbar-width: none
+    
+   
+}
+.user-photo{
+    width:90px;
+    height: 90px;
+    background-image: linear-gradient(90deg,#3F91FF,#2776FF);
+
+}
+
+.change-btn{
+    width:35%;
+}
+
+.change-btn:hover{
+    background-color: #E5E7EB;
+    
+
+}
+
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+label span {
+  color: red;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #d9dee7;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #7b3cff;
+  box-shadow: 0 0 0 2px rgba(123, 60, 255, 0.15);
+}
+
+
+textarea {
+  resize: none;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+
+.modal-footer {
+  display: flex;
+  gap: 12px;
+
+}
+
+.btn-cancel {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: none;
+  background: #f3f4f6;
+  font-weight: 600;
+}
+.btn-cancel:hover{
+    background-color: #E5E7EB;
+}
+
+.btn-save {
+  flex: 1;
+  padding:10px 12px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #7b3cff, #5a2dff);
+  color: white;
+  font-weight: 600;
+}
+.contact-photo{
+    width:13%;
+    border-radius: 20%;
+}
+.contact-photo img{
+ border-radius: 20%;
+}
+.contact-phone{
+    font-size: 0.85rem;
+
+}
+.contact-name{
+    font-size: 0.9rem;
+}
+.phone-icon{
+    background-color:#DBEAFE ;
+   padding:1% 6%;
+   border-radius: 20%;
+}
+.phone-icon i{
+    color:#155DFC;
+}
+.contact-mail{
+     padding:1% 2%;
+   border-radius: 20%;
+   background-color:#EDE9FE ;
+
+
+}
+.contact-mail i{
+    color:#9040FE;
+}
+
+.gmail-name{
+font-size: 0.8rem;
+}
+.contact-location{
+      padding:1% 2%;
+       border-radius: 20%;
+    background-color:#D0FAE5 ;
+}
+.contact-location i{
+    color:#009966
+}
+.location-name{
+font-size: 0.8rem;
+}
+.group-selected{
+    background-color:#C1EAFE ;
+    color:#155DFC;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+}
+.purpose{
+    background-color:#FFF1F2;
+    color:#F13F6E;
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.footer-card{
+    background-color:#FAFBFC ;
+
+  
+   
+}
+.phone-btn{
+    background-color: #dbfceb;
+    border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    color:#009966
+
+}
+.phone-btn:hover{
+    background-color:#D0FAE5 ;
+
+}
+.mail-btn{
+    background-color:#F5F3FF ;
+    border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    color:#7F22FE
+}
+.mail-btn:hover{
+    background-color:#EDE9FE ;
+    color:#FFB900
+}
+.pen-color{
+    color:oklch(55.1% .027 264.364);
+     border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    background-color: #FAFBFC ;
+}
+.pen-color:hover{
+    background-color:#EEF2FF ;
+    color:#4F39F6
+}
+.delete-color{
+    color:oklch(55.1% .027 264.364);
+     border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    background-color: #FAFBFC ;
+}
+.delete-color:hover{
+    background-color:#FFF1F2 ;
+    color:#EC003F
+}
+
+.heart-color{
+    color:oklch(70.7% .022 261.325);
+     border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    background-color: #FAFBFC ;
+}
+.heart-color1{
+    background-color:pink ;
+    color:#FA174A ;
+    border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+}
+.heart-color:hover{
+    background-color:#F3F4F6 ;
+    color:#FF2056
+}
+.star-color{
+    color:oklch(70.7% .022 261.325);
+     border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    background-color: #FAFBFC ;
+
+}
+.star-color:hover{
+ background-color:#F3F4F6 ;
+ color:#FFB900
+}
+.inner-card{
+    border:solid 2px #efefef;
+    box-shadow:0px 2px 2px #E7E7F0;
+   
+    
+}
+.inner-card:hover{
+    box-shadow:0px 2px 10px #E7E7F0 ;
+
+}
+
+
+
+
+.favorite-card {
+  background: #FAFBFC;
+  padding: 12px 16px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom: 10px;
+  width:90%;
+  margin-top: 5px;
+}
+.favorite-card:hover{
+    background-color: #FFFBEB;
+
+}
+.fav-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fav-call-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #d9fbe4;
+  border: none;
+color: #16a34a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.favorite-card:hover .fav-call-btn{
+    background-color: #00BC7D;
+    color:white
+}
+
+
+
+
+
+
+
+
+
+
+
+.emerge-card {
+  background: #FAFBFC;
+  padding: 12px 16px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom: 10px;
+  width:90%;
+  margin-top: 5px;
+}
+.emerge-card:hover{
+    background-color:pink;
+
+}
+.emerge-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #FB194C, #ED0027);
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emerge-call-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #d9fbe4;
+  border: none;
+color: #16a34a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.emerge-card:hover .emerge-call-btn{
+    background-color: #00BC7D;
+    color:white
+}
+
+
+
+
+
+.star-added1{
+    border:0;
+    border-radius: 7px;
+    padding: 0.3rem 0.7rem;
+    background-color:#fbf2cf ;
+    color:#FFB900
+}
+.contact-initials {
+    width:50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #00c6ff, #0072ff); 
+    color: #fff;              
+    font-weight: 700;         
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+           
+}
